@@ -108,7 +108,7 @@ Edit `src/test/resources/config/config.properties` to update the target environm
 ```properties
 url=https://parasoft.com
 browser=chrome
-implicitWait=10
+
 ```
 
 To adjust parallel thread concurrency, update `data-provider-thread-count` in `testng.xml`:
